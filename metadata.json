@@ -1,0 +1,6 @@
+{
+  "name": "The Foundry & Co. Mercantile",
+  "description": "American vintage e-commerce storefront, store management dashboard, admin console, and dynamic QRIS payment system powered by PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
